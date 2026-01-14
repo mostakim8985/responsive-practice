@@ -53,6 +53,11 @@ nav {
     text-decoration: none;
     color: #8987A1;
 }
+.cart-info ul li a:hover {
+    color: black;
+    border-bottom: 1px solid black;
+    transition: 0.3s ease-out;
+}
 
 nav .cart-info {
     align-items: center;
