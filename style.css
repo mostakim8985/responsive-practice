@@ -326,10 +326,85 @@ nav .cart-info {
 }
 
 
+/* fifth container */
 
+.fifth-container {
+    max-width: 1440px;
+    height: 530px;
+    margin: 0 auto;
+}
 
+.fifth-con-image {
+    background-image: url("assets/news-letter-bg.png");
+    width: 100%;
+    height: 100%;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
 
+.fifth-container form h1 {
+    font-family: "Noto Serif", serif;
+    font-size: 3rem;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 16px;
+}
+.fifth-container form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.fifth-container form input {
+    width: 644px;
+    padding: 15px 20px;
+    border: none;
+}
+.fifth-container form button {
+    border: none;
+    padding: 14px 50px;
+    margin-left: -4px;
+    background-color: #E95A08;
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+}
+footer {
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 50px 160px;
+}
+.footer-container {
+display: flex;
+justify-content: space-between;
+}
+.footer-logo{
+   width: 360px; 
+}
+.footer-logo p{
+    font-size: 1.3rem;
+    color: rgba(0, 0, 0, 0.5);
+    margin-top: 16px;
+}
+.footer-container ul li {
+    list-style: none;
+    margin-bottom: 32px;
+}
+.footer-container ul li a {
+    text-decoration: none;
+    color: rgba(0, 0, 0, 0.5);
+}
 
+.social-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+}
 /* for small devise */
 @media screen and (max-width: 576px) {
 
@@ -434,16 +509,55 @@ nav .cart-info {
         height: 184px;
 
     }
-    .big-image h2, .small-image1 h3, .small-image2 h3{
+
+    .big-image h2,
+    .small-image1 h3,
+    .small-image2 h3 {
+
+        font-size: 1.25rem;
+
+    }
+
+    .big-image h3 {
+        font-size: 1rem;
+    }
+
+    .frth-con-image {
+        margin-top: 50px;
+    }
+
    
+.fifth-container form input {
+    width: 218px;
+}
+.fifth-container {
+    height: 275px;
+}
+.fifth-container form h1 {
     font-size: 1.25rem;
-   
+}
+.fifth-container form button {
+    font-size: 1rem;
+    padding: 14px 12px;
 }
 
-.big-image h3 {
+footer {
+padding: 0 16px;
+padding-bottom: 16px;
+margin-top: 50px;
+}
+.footer-container {
+    flex-direction: column;
+    
+}
+.footer-logo {
+    margin-bottom: 20px;
+    width: 100%;
+}
+.footer-logo p {
     font-size: 1rem;
+    
 }
-.frth-con-image {
-    margin-top: 50px;
-}
+
+
 }
